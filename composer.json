@@ -1,0 +1,23 @@
+{
+  "name": "ender/messenger-redis",
+  "description": "Opt-in Redis Streams at-least-once transport with consumer groups and leases.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/messenger": "^0.1",
+    "ender/identity-contracts": "^0.1",
+    "ender/redis-client": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Bridge\\RedisMessenger\\": ""
+    }
+  },
+  "authors": [
+    {
+      "name": "Damien James Ramon",
+      "email": "kizuna@galactic-shrine.com"
+    }
+  ]
+}
