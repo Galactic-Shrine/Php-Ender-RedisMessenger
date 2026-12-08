@@ -7,3 +7,32 @@
 /var/
 .env.local
 .env.*.local
+
+# Repository hygiene added during retrospective Git initialization.
+/vendor/
+/node_modules/
+/.git/
+/var/
+/.dependencies/
+/.vs/
+/.vscode/
+/.idea/
+/.phpunit.cache/
+/.phpunit.result.cache
+/coverage/
+auth.json
+.env.local
+.env.*.local
+*.log
+*.tmp
+*.vsix
+*.sqlite
+*.db
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Private reconstruction records stay outside published repositories.
+/.history/
+/HISTORIQUE-RECONSTRUIT.md

@@ -1,0 +1,2 @@
+# Preserve every recovered/source byte; do not normalize line endings.
+* -text
